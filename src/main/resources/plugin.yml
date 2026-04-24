@@ -1,0 +1,23 @@
+name: RandomItem
+version: '1.0.0'
+main: com.alextang.randomtree.RandomItemPlugin
+api-version: '1.21.11'
+load: POSTWORLD
+author: alextang
+description: 通过动态 C++ 脚本生成随机 Minecraft 内容。
+softdepend:
+  - WorldGit
+
+commands:
+  random:
+    description: 执行动态 C++ 随机生成项。
+    usage: /random <item> [args] | /random list | /random reload | /random undo
+    permission: randomitem.use
+
+permissions:
+  randomitem.use:
+    description: 允许执行随机生成项。
+    default: true
+  randomitem.reload:
+    description: 允许刷新 C++ 脚本清单。
+    default: op
